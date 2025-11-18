@@ -1,0 +1,22 @@
+import java.util.Scanner;
+class Perfectno{
+    public static boolean isPerfect(int no){
+        int sum=0;
+        for(int i=1;i<no;i++){
+            if(no%i==0){
+                sum+=i;
+            }
+
+        }
+        return sum==n;
+    }
+    public static void main(String[] args){
+        int arr[]={6,12,28,15,496};
+        for(int n=0;n<arr.length;n++){
+            if(isPerfect(arr[i])){
+                System.out.println(n+"is Perfect");
+            }
+        }
+
+    }
+}
